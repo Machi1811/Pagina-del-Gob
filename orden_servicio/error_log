@@ -1,0 +1,94 @@
+[18-Feb-2018 18:31:53 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[18-Feb-2018 13:31:53 America/Lima] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/orden_servicio/conexion.php on line 6
+[18-Feb-2018 13:31:53 America/Lima] PHP Warning:  Unknown: 1 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[18-Feb-2018 18:31:54 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[18-Feb-2018 18:31:54 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[18-Feb-2018 18:31:54 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[06-Mar-2018 22:36:44 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[06-Mar-2018 17:36:44 America/Lima] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/orden_servicio/conexion.php on line 6
+[06-Mar-2018 17:36:44 America/Lima] PHP Warning:  Unknown: 1 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[06-Mar-2018 22:36:45 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[06-Mar-2018 22:36:45 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[06-Mar-2018 22:36:45 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[06-Mar-2018 22:36:57 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[06-Mar-2018 22:36:57 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[06-Mar-2018 22:36:57 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[06-Mar-2018 23:19:13 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[06-Mar-2018 18:19:13 America/Lima] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/orden_servicio/conexion.php on line 6
+[06-Mar-2018 18:19:13 America/Lima] PHP Warning:  Unknown: 1 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[06-Mar-2018 23:25:30 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[06-Mar-2018 18:25:30 America/Lima] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/orden_servicio/conexion.php on line 6
+[06-Mar-2018 18:25:30 America/Lima] PHP Warning:  Unknown: 1 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[06-Mar-2018 23:25:40 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[06-Mar-2018 23:25:40 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[06-Mar-2018 23:25:40 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[06-Mar-2018 23:25:46 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[06-Mar-2018 23:25:46 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[06-Mar-2018 23:25:46 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:53:31 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 09:53:31 America/Lima] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/orden_servicio/conexion.php on line 6
+[19-Mar-2018 09:53:31 America/Lima] PHP Warning:  Unknown: 1 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:53:32 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:53:32 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:53:32 UTC] PHP Warning:  Unknown: 1 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:53:51 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:53:51 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:53:51 UTC] PHP Warning:  Unknown: 1 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:53:54 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:53:54 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:53:54 UTC] PHP Warning:  Unknown: 1 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:53:55 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:53:55 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:53:55 UTC] PHP Warning:  Unknown: 1 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:53:55 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:53:55 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:53:55 UTC] PHP Warning:  Unknown: 1 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:53:59 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:53:59 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:53:59 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:54:09 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:54:09 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:54:09 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:54:16 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:54:16 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:54:16 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:54:31 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:54:31 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:54:31 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:54:47 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:54:47 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:54:47 UTC] PHP Warning:  Unknown: 5 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:54:52 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:54:52 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:54:52 UTC] PHP Warning:  Unknown: 1 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:54:55 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:54:55 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:54:55 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:55:02 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:55:02 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:55:02 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:55:09 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:55:09 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:55:09 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:55:23 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:55:23 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:55:23 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:57:30 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:57:30 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:57:30 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:57:35 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:57:35 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:57:35 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:57:42 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:57:42 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:57:42 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:57:53 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:57:53 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:57:53 UTC] PHP Warning:  mysql_result(): Unable to jump to row 0 on MySQL result index 9 in /home/multiserviciosri/public_html/SisGuber/Abaste/orden_servicio/modificar_ordenservicio.php on line 339
+[19-Mar-2018 14:57:53 UTC] PHP Warning:  Unknown: 5 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:57:54 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:57:54 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:57:54 UTC] PHP Warning:  Unknown: 1 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
+[19-Mar-2018 14:58:08 UTC] PHP Warning:  Unknown: function '0' not found or invalid function name in Unknown on line 0
+[19-Mar-2018 14:58:08 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/multiserviciosri/public_html/SisGuber/Abaste/conexion.php on line 6
+[19-Mar-2018 14:58:08 UTC] PHP Warning:  Unknown: 2 result set(s) not freed. Use mysql_free_result to free result sets which were requested using mysql_query() in Unknown on line 0
